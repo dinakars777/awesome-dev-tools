@@ -130,6 +130,7 @@ Modern development happens in the terminal. This list focuses on CLI/TUI tools t
 - [starship](https://github.com/starship/starship) - Minimal, fast shell prompt.
 - [direnv](https://github.com/direnv/direnv) - Load environment variables based on directory.
 - [asdf](https://github.com/asdf-vm/asdf) - Manage multiple runtime versions.
+- [Work Address Agent Tracker](https://github.com/work-address/dashboard/tree/main/packages/agent-tracker) - Records time from supported coding-agent sessions and reports it separately from human project hours.
 
 ## Fun
 
