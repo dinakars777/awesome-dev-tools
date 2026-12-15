@@ -39,6 +39,7 @@ Modern development happens in the terminal. This list focuses on CLI/TUI tools t
 - [make](https://www.gnu.org/software/make/) - Classic build automation tool.
 - [earthly](https://github.com/earthly/earthly) - Build automation tool that executes in containers.
 - [mage](https://github.com/magefile/mage) - Make-like build tool using Go.
+- [Depyore](https://github.com/uniqueopensource/depyore) - CLI that reconstructs Python and Node.js dependency environments and checks whether a Python dependency update broke a project.
 
 ## Code Quality
 
