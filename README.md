@@ -56,6 +56,7 @@ Modern development happens in the terminal. This list focuses on CLI/TUI tools t
 - [hurl](https://github.com/Orange-OpenSource/hurl) - Run and test HTTP requests with plain text.
 - [grpcurl](https://github.com/fullstorydev/grpcurl) - Command-line tool for interacting with gRPC servers.
 - [postman-cli](https://www.postman.com/downloads/) - Postman CLI for API testing.
+- [TwinFork](https://github.com/uniqueopensource/TwinFork) - Linux and macOS CLI for branching local API test environments and replaying minimized integration failures.
 
 ## Database Tools
 
