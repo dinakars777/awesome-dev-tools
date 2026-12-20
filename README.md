@@ -130,6 +130,7 @@ Modern development happens in the terminal. This list focuses on CLI/TUI tools t
 - [starship](https://github.com/starship/starship) - Minimal, fast shell prompt.
 - [direnv](https://github.com/direnv/direnv) - Load environment variables based on directory.
 - [asdf](https://github.com/asdf-vm/asdf) - Manage multiple runtime versions.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Fun
 
