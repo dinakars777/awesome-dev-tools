@@ -115,6 +115,7 @@ Modern development happens in the terminal. This list focuses on CLI/TUI tools t
 - [pass](https://www.passwordstore.org/) - Standard Unix password manager.
 - [vault](https://github.com/hashicorp/vault) - Tool for secrets management.
 - [trivy](https://github.com/aquasecurity/trivy) - Security scanner for containers and code.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Verify signed AI evidence archives locally from the command line.
 
 ## Documentation
 
